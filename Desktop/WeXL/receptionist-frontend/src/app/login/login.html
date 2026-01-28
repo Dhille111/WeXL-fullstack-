@@ -1,0 +1,56 @@
+<div class="auth-page">
+  <div class="auth-card">
+
+    <h1 class="title">
+      Welcome Back <span>👋</span>
+    </h1>
+
+    <p class="subtitle">Please login to your account</p>
+
+    <form (ngSubmit)="login()">
+
+      <!-- Email -->
+      <div class="field">
+        <label>Email</label>
+        <div class="input-box">
+          <span class="icon">📧</span>
+          <input
+            type="email"
+            [(ngModel)]="user.email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="field">
+        <label>Password</label>
+        <div class="input-box">
+          <span class="icon">🔒</span>
+          <input
+            type="password"
+            [(ngModel)]="user.password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          />
+          <span class="eye">👁</span>
+        </div>
+      </div>
+
+      <div class="forgot">Forgot Password?</div>
+
+      <button type="submit">Login</button>
+
+    </form>
+
+    <p class="message" *ngIf="message">{{ message }}</p>
+
+    <p class="signup">
+      Don't have an account? <span>Sign Up</span>
+    </p>
+
+  </div>
+</div>

@@ -1,0 +1,130 @@
+/* Background */
+.auth-page {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff8a65, #ba68c8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Card */
+.auth-card {
+  width: 380px;
+  background: #fdecef;
+  padding: 32px 28px;
+  border-radius: 22px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.title span {
+  margin-left: 6px;
+}
+
+/* Subtitle */
+.subtitle {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 26px;
+}
+
+/* Field */
+.field {
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Input container */
+.input-box {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.icon {
+  margin-right: 8px;
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+.eye {
+  margin-left: auto;
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+/* Input */
+input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* Forgot */
+.forgot {
+  text-align: right;
+  font-size: 13px;
+  color: #ff7043;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #ff7043, #9c6ade);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Message */
+.message {
+  margin-top: 14px;
+  font-weight: 600;
+  color: #16a34a;
+}
+
+/* Signup */
+.signup {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.signup span {
+  color: #ff7043;
+  font-weight: 600;
+  cursor: pointer;
+}
